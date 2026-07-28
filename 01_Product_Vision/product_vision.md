@@ -464,6 +464,8 @@ We **will** build:
 | Wires, terminals, hardware | — | 10.00 | 10.00 |
 | **Total Prototype BOM** | | | **~€90** |
 
+> **Note on BOM Cost:** ~€90 is a rounded prototype estimate. The precise calculated product BOM for the "Smart Apartment Basic" package is **€92.50** (see [Business Plan](../08_Business_Plan/business_plan.md), Section 3.2). The prototype BOM in [DOC_007](../06_Technical_Development/hardware_prototype_specification.md) is ~€103.50 for V1 (includes additional items: fuse holder, cable glands, RGB LED). All figures are consistent within their respective scope — the difference is rounding and prototype vs. product configuration.
+
 **Target Production BOM (50+ units):** €55–65
 
 #### System Architecture
@@ -573,7 +575,7 @@ We **will** build:
 | Milestone | Deliverable |
 |---|---|
 | "Smart Apartment Basic" package | Leak protection (3 sensors + 1 valve + controller) |
-| "Smart Apartment Pro" package | Leak + climate (temperature, humidity) + energy monitoring |
+| "Smart Apartment Plus" package | Leak + climate (temperature, humidity) + energy monitoring |
 | Installation service | 2-hour professional installation, testing, customer walkthrough |
 | Support package | 30-day warranty, Telegram support bot, optional monitoring subscription |
 | Pricing sheet | Clear B2C and B2B pricing tiers |
@@ -609,9 +611,9 @@ We **will** build:
 
 | Package | Sensors | Price (Installation) | Monitoring (Monthly) |
 |---|---|---|---|
-| **Basic Protect** | 3 leak sensors + 1 valve | €299 | €4.99 |
-| **Home Protect** | 5 leak + 3 climate + 2 valves | €599 | €9.99 |
-| **Total Protect** | 8 leak + 5 climate + 3 valves + energy | €999 | €14.99 |
+| **Smart Apartment Basic** | 3 leak sensors + 1 valve | €299 | €4.99 |
+| **Smart Apartment Plus** | 5 leak + 3 climate + 2 valves | €599 | €9.99 |
+| **Smart Apartment Total** | 8 leak + 5 climate + 3 valves + energy | €999 | €14.99 |
 
 #### B2B (Per Apartment, 10+ Units)
 

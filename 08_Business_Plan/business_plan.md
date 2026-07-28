@@ -63,9 +63,9 @@ The AI Smart Home Automation Platform is a **building intelligence company** tha
 | Metric | Year 1 | Year 3 | Year 5 |
 |---|---|---|---|
 | **Apartments Installed (cumulative)** | 30 | 500 | 2,400 |
-| **Annual Revenue** | €14,400 | €163,650 | €532,800 |
-| **Subscription ARR** | €1,800 | €64,800 | €345,600 |
-| **Gross Margin** | 42% | 48% | 55% |
+| **Annual Revenue** | €17,100 | €191,600 | €669,100 |
+| **Subscription ARR** | €1,700 | €37,800 | €230,400 |
+| **Gross Margin** | 72% | 74% | 79% |
 | **Team Size** | 1 (founder) | 3–5 | 8–12 |
 | **Primary Market** | Belgrade pilot | Serbia | Balkans |
 

@@ -280,6 +280,11 @@ Prototype development is split into three incremental versions. Each version bui
 │    GPIO26 → Relay IN2 (spare)                                    │
 │    GPIO33 ← Manual override button (with 10kΩ pull-up)           │
 │                                                                   │
+│  ════════════════════════════════════════════════════════════    │
+│  CANONICAL SOURCE: DOC_007A — Hardware Pin Mapping                │
+│  (hardware_pin_mapping.md)                                        │
+│  ════════════════════════════════════════════════════════════    │
+│                                                                   │
 │  All internal connections use screw terminals or soldered         │
 │  connections with heat-shrink insulation.                         │
 │  No breadboard. No jumper wires.                                  │

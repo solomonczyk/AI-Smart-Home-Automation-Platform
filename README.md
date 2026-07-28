@@ -45,7 +45,7 @@ A unified platform:
 Sensors → ESP32 Controllers → Home Assistant → AI Agents → User Dashboard
 ```
 
-**Starting MVP:** Smart Leak Protection System — detects water, shuts off the valve, notifies you. €90 in hardware prevents €5,000+ in damage.
+**Starting MVP:** Smart Leak Protection System — detects water, shuts off the valve, notifies you. ~€90 in hardware (prototype estimate; product BOM: €92.50 — see [Business Plan](08_Business_Plan/business_plan.md)) prevents €5,000+ in damage.
 
 ## Target Markets
 

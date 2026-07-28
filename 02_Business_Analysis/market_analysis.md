@@ -58,6 +58,26 @@ Europe represents approximately **$24 billion** (2025), with Germany commanding 
 
 ---
 
+> ⚠️ **DATA VERIFICATION STATUS — SMART_HOME_AUDIT_001**
+>
+> This document contains market size claims, CAGR figures, TAM/SAM/SOM estimates, and competitive assertions that **require source verification** before any external presentation (investors, banks, grants, developers).
+>
+> **Required action:** Each numerical metric (market size, growth rate, market share, competitor revenue) must be traceable to a specific, dated, verifiable source. The following sections are affected:
+> - §2 (Global Market) — $175B, $490B, 23.1% CAGR, 29.8% AI CAGR
+> - §3 (European Market) — $24B, 25.9% Germany share
+> - §4 (Balkans Market) — all regional figures
+> - §5 (Serbia Market) — construction volumes, dwelling data
+> - §10 (TAM/SAM/SOM) — all tier estimates
+> - §12 (Competitive Landscape) — competitor revenue/install figures
+>
+> **Reference format required:** `[Source: Report Name, Publisher, Date, URL/DOI]`
+>
+> **Target completion:** Before first investor presentation or grant application.
+>
+> For internal strategic discussion, current figures are acceptable as directional estimates.
+
+---
+
 ## 2. Global Smart Home Market
 
 ### 2.1 Market Size & Growth

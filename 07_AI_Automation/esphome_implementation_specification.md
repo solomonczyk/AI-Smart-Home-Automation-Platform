@@ -1294,7 +1294,7 @@ binary_sensor:
   - platform: gpio
     pin:
       number: GPIO34
-      mode: INPUT_PULLUP
+      mode: INPUT  # External 10kΩ pull-up per DOC_007; GPIO34 is input-only (no internal pull-up)
     name: "Leak Sensor 1"
     id: leak_sensor_1
     device_class: moisture
@@ -1309,7 +1309,7 @@ binary_sensor:
 
 switch:
   - platform: gpio
-    pin: GPIO26
+    pin: GPIO25  # Valve relay per DOC_007 canonical pin map
     name: "Valve Close Relay"
     id: valve_close_relay
     restore_mode: ALWAYS_OFF  # Power-on = valve open (fail-safe: NC valve)
@@ -1503,6 +1503,8 @@ This section provides **reference configurations** for the three primary device 
 
 **Hardware:** ESP32 DevKit, 2× water leak conductivity sensors (GPIO), 1× NC valve relay (GPIO), status LED (GPIO2).
 
+> **Pin assignments are derived from the canonical source:** [SMART_HOME_DOC_007A — Hardware Pin Mapping](../06_Technical_Development/hardware_pin_mapping.md). Any discrepancy → pin mapping document wins.
+
 ```yaml
 # devices/water-guard/water-guard-v2.yaml
 # WaterGuard V2 — Leak Detection & Automatic Valve Controller
@@ -1525,7 +1527,7 @@ binary_sensor:
   - platform: gpio
     pin:
       number: GPIO34
-      mode: INPUT_PULLUP
+      mode: INPUT  # External 10kΩ pull-up per DOC_007; GPIO34 is input-only (no internal pull-up)
     name: "Leak Sensor 1"
     id: leak_sensor_1
     device_class: moisture
@@ -1546,7 +1548,7 @@ binary_sensor:
   - platform: gpio
     pin:
       number: GPIO35
-      mode: INPUT_PULLUP
+      mode: INPUT  # External 10kΩ pull-up per DOC_007; GPIO35 is input-only (no internal pull-up)
     name: "Leak Sensor 2"
     id: leak_sensor_2
     device_class: moisture
@@ -1567,7 +1569,7 @@ binary_sensor:
 # --- Valve Relay ---
 switch:
   - platform: gpio
-    pin: GPIO26
+    pin: GPIO25  # Valve relay per DOC_007 canonical pin map (GPIO26 = spare)
     name: "Valve Close"
     id: valve_close_relay
     icon: "mdi:valve"
@@ -1860,7 +1862,7 @@ This appendix catalogs all ESPHome native components used across the platform, w
 | `api` | Core | `encryption.key` | API encryption mandatory in production |
 | `logger` | Core | `level: INFO`, `baud_rate: 0` | UART disabled in production |
 | `web_server` | Optional | `local: true`, `auth` | Disabled in production |
-| `gpio.binary_sensor` | Sensor | `pin`, `filters.delayed_on/off` | Always use INPUT_PULLUP; always debounce |
+| `gpio.binary_sensor` | Sensor | `pin`, `filters.delayed_on/off` | Use INPUT_PULLUP (pins with internal pull-up) or INPUT + external pull-up (input-only pins: GPIO34–39); always debounce |
 | `gpio.switch` | Actuator | `pin`, `restore_mode`, `inverted` | `restore_mode` must match safety requirements |
 | `adc` | Sensor | `pin`, `attenuation`, `filters` | Calibrate per-instance; document noise floor |
 | `i2c` | Bus | `sda`, `scl`, `frequency`, `scan` | Scan on boot to detect missing peripherals |
