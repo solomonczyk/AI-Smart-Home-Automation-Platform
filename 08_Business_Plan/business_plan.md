@@ -259,9 +259,9 @@ We design, assemble, and sell pre-configured hardware packages. We are a **syste
 
 | Package | B2C Price | Developer Price (per unit) | BOM Cost | Dev Margin |
 |---|---|---|---|---|
-| **Smart Basic** | €299 | **€199** | €107.50 | 46% |
-| **Smart Plus** | €599 | **€399** | €184.00 | 54% |
-| **Smart Total** | €999 | **€699** | €331.00 | 53% |
+| **Smart Apartment Basic** | €299 | **€199** | €107.50 | 46% |
+| **Smart Apartment Plus** | €599 | **€399** | €184.00 | 54% |
+| **Smart Apartment Total** | €999 | **€699** | €331.00 | 53% |
 
 Developer pricing is lower because:
 - Bulk purchasing reduces component costs
@@ -830,7 +830,7 @@ Shelly (DIY) █                                €50–200 (relays only, no pla
 
 ---
 
-### 6.2 Single Apartment Economics — Developer Channel (Smart Basic, 50-unit building)
+### 6.2 Single Apartment Economics — Developer Channel (Smart Apartment Basic, 50-unit building)
 
 #### Revenue per Apartment (Developer Channel)
 
